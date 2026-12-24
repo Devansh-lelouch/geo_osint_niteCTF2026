@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>niteCTF</title>
+  <link rel="icon" type="image/png" href="/img/assets/logo-2026.png">
+  <link rel="stylesheet" href="/css/chall.css?v=20261224-1">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css" />
+  <link rel="stylesheet" href="https://cdn.pannellum.org/2.5/pannellum.css" />
+</head>
+
+<body>
+  <div id="hud">
+    <p id="chall-title"></p>
+    <p id="chall-result"></p>
+    <a href="/" id="home-btn">Home</a>
+  </div>
+
+  <div id="pano"></div>
+
+  <button type="button" id="toggle-overlays"
+    aria-label="Hide challenge and map panels" aria-pressed="false" title="Hide panels">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path class="eye-shape" d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" />
+      <circle class="eye-shape" cx="12" cy="12" r="2.75" />
+      <path class="eye-slash" d="M4 4 20 20" />
+    </svg>
+  </button>
+
+  <div id="outer-map">
+    <button type="button" id="toggle-map" aria-label="Toggle map size">&#x26F6;</button>
+    <div id="map"></div>
+    <button type="button" id="submit">Select Location</button>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+  <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.4/leaflet-maplibre-gl.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="https://cdn.pannellum.org/2.5/pannellum.js"></script>
+  <script src="/js/chall.js?v=20261224-1"></script>
+</body>
+
+</html>

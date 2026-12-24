@@ -1,0 +1,11 @@
+.commandcode/
+node_modules/
+server.key
+server.cert
+secret.json
+.vercel
+.env*
+
+# Raw Street View exports (filenames contain pano IDs)
+panorama-*.png
+/*.png

@@ -1,0 +1,22 @@
+{
+  "name": "geosint",
+  "version": "1.1.0",
+  "description": "Cryptonite's platform for geo-osint challenges",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Devansh-lelouch/geo_osint_niteCTF2026.git"
+  },
+  "author": "kafka",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
